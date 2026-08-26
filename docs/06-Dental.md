@@ -5,15 +5,9 @@ sidebar_label: "06. Dental"
 sidebar_position: 6
 ---
 
-</figcaption>
-
-
-
 ![](/img/media/image171.emf)
 
 To draw using [Cross Sectional] pane, select [Nerve] from the [Task Tools] menu and click on a starting point in the [Cross Sectional] pane as shown below. Scroll to navigate between slice images and click on the next connecting point. The same process can be repeated on the [Axial] pane.
-
-
 
 ![](/img/media/image172.jpeg)**Fig. 6.6** Drawing nerve path in Axial and Cross Sectional panes
 
@@ -38,10 +32,7 @@ The same goes for nerve paths. Press \[Esc\] when finished.
 The Dental tab allows for implant planning and surgery simulation. OnDemand3D™’s implant library includes real-size implant fixtures and abutments from all major manufacturers. Some of the analysis tools available on this tab are \[Bone Density Graph\] and \[Deviation\].
 
 <table >
-<colgroup>
-<col  />
-<col  />
-</colgroup>
+
 <thead>
 <tr>
 <th ></th>
@@ -49,72 +40,51 @@ The Dental tab allows for implant planning and surgery simulation. OnDemand3D™
 
 <strong>Description</strong>
 
-</th>
-</tr>
-</thead>
 <tbody>
 <tr>
 <td >
 
 ![](/img/media/image177.png)![](/img/media/image178.png)![](/img/media/image179.png)![](/img/media/image180.png)![](/img/media/image181.png)![](/img/media/image182.png)![](/img/media/image183.png)
 
-</td>
 <td >
 
 Pick implant fixture from library and place.
 
-</td>
-</tr>
 <tr>
 <td ></td>
 <td >
 
 Place a previously selected implant.
 
-</td>
-</tr>
 <tr>
 <td ></td>
 <td >
 
 Displays bone density information inside and surrounding the implant in graphs and color maps.
 
-</td>
-</tr>
 <tr>
 <td ></td>
 <td >
 
 View properties of the placed implants.
 
-</td>
-</tr>
 <tr>
 <td ></td>
 <td >
 
 Provides an abutment library.
 
-</td>
-</tr>
 <tr>
 <td ></td>
 <td >
 
 Calculate the deviation between two implants.
 
-</td>
-</tr>
 <tr>
 <td ></td>
 <td >
 
 Generate virtual tooth
-
-</td>
-</tr>
-</tbody>
-</table>
 
 **Pick and Place**
 
@@ -122,14 +92,9 @@ Generate virtual tooth
 
 **Fig. 6.10** \[Implant Library\] Window
 
-
 ![](/img/media/image185.png)
 
-
 6. Dental
-
-
-
 
 **Fig. 6.11** Add to favorites
 
@@ -164,359 +129,254 @@ Users will be able to see bone density information of both the inside and outsid
 **Fig. 6.15** Bone Density Information shown in graph and color map form
 
 <table >
-<colgroup>
-<col  />
-<col  />
-<col  />
-</colgroup>
+
 <thead>
 <tr>
 <th >
 
 <strong>Lekholm and Zarb Scale</strong>
 
-</th>
 <th >
 
 <strong>Lower Bound</strong>
 
-</th>
 <th >
 
 <strong>Upper Bound</strong>
 
-</th>
-</tr>
-</thead>
 <tbody>
 <tr>
 <td >
 
 <strong>D1</strong>
 
-</td>
 <td >
 
 More than 1250 HU
 
-</td>
 <td ></td>
-</tr>
+
 <tr>
 <td >
 
 <strong>D2</strong>
 
-</td>
 <td >
 
 850 HU
 
-</td>
 <td >
 
 1250 HU
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>D3</strong>
 
-</td>
 <td >
 
 350 HU
 
-</td>
 <td >
 
 850 HU
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>D4</strong>
 
-</td>
 <td >
 
 150 HU
 
-</td>
 <td >
 
 350 HU
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>D5</strong>
 
-</td>
 <td ></td>
 <td >
 
 Less than 150 HU
 
-</td>
-</tr>
-</tbody>
-</table>
-
 ![](/img/media/image191.png)
-
 
 ![](/img/media/image192.png)
 
-
 6. Dental
-
-
-
 
 For more options, users can right click on an implant fixture, and the following drop-down menu will appear.
 
 **Fig. 6.16** Implant Right-click menu
 
 <table >
-<colgroup>
-<col  />
-<col  />
-</colgroup>
+
 <thead>
 <tr>
 <th >
 
 <strong>Function</strong>
 
-</th>
 <th >
 
 <strong>Description</strong>
 
-</th>
-</tr>
-</thead>
 <tbody>
 <tr>
 <td >
 
 <strong>Manufacturer Implant list</strong>
 
-</td>
 <td >
 
 A quick menu to replace existing implant with another from the same manufacturer
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>Copy Implant</strong>
 
-</td>
 <td >
 
 ![](/img/media/image193.png)Copy the selected implant with angle and distance settings.
 
-
 <strong>[Distance]</strong> is the distance from the original implant fixture to the copied fixture.
-
 
 <strong>[Direction]</strong> selects whether the copied implant is to the right or left side of the original implant.
 
-
-
 <strong>[Linked]</strong> keeps the copied implant at the same angle of the original one.
-
-
 
 To <strong>[Unlink]</strong>, right-click on the implant and choose [Unlink Implant].
 
-
 <strong>[Amount]</strong>is the number of implant copies to be made.
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>Replace Implant</strong>
 
-</td>
 <td >
 
 Replace with another implant from the library
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>Rotate Implant</strong>
 
-</td>
 <td >
 
 Rotate implant
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>Hide Implant</strong>
 
-</td>
 <td >
 
 Hide selected implant
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>Remove Implant</strong>
 
-</td>
 <td >
 
 Remove selected implant
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>Lock Implant Position</strong>
 
-</td>
 <td >
 
 Lock selected implant’s position and information
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>Implant Properties</strong>
 
-</td>
 <td >
 
 ![](/img/media/image194.jpeg)View and edit implant properties. The [Modify
 
-
 Implant] dialog will pop up with all of the main properties.
-
 
 Users are also allowed to change ‘Tooth Number’ information by selecting
 
-
 [Change].
 
-</td>
-</tr>
-</tbody>
-</table>
-
 <table>
-<colgroup>
-<col  />
-<col  />
-</colgroup>
+
 <thead>
 <tr>
 <th >
 
 <strong>Attach Abutment</strong>
 
-</th>
 <th >
 
 Attach an abutment
 
-</th>
-</tr>
-</thead>
 <tbody>
 <tr>
 <td >
 
 <strong>Rotate Abutment</strong>
 
-</td>
 <td >
 
 Rotate selected abutment
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>Detach Abutment</strong>
 
-</td>
 <td >
 
 Remove selected abutment
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>Bone Density Graph</strong>
 
-</td>
 <td >
 
 Provides a shortcut to the implant [Bone Density Graph], which displays bone density information inside and surrounding the selected implant fixture.
 
+For more info, please see page [46](#BoneDensityGraph) <strong>(Section 6.1: Dental: Bone Density Graph)</strong>
 
-For more info, please see page <a href="#BoneDensityGraph">46</a> <strong>(Section 6.1: Dental: Bone Density Graph)</strong>
-
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>Change Implant Color</strong>
 
-</td>
 <td >
 
 ![](/img/media/image195.jpeg)Change color of selected implant for color-coding
 
-
 <strong>Fig. 6.19</strong> Change implant color
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>Change Abutment Color</strong>
 
-</td>
 <td >
 
 Change color of selected abutment
-
-</td>
-</tr>
-</tbody>
-</table>
 
 > 6\. Dental
 
@@ -737,51 +597,35 @@ The size of the area can be easily adjusted with the navigation points at the en
 The TMJ layout is designed so that users can study the Temporomandibular Joint with the four different views available: Axial, 3D, Coronal and Sagittal. The following two task tools have a specialized function in the \[TMJ\] layout.
 
 <table >
-<colgroup>
-<col  />
-<col  />
-</colgroup>
+
 <thead>
 <tr>
 <th >
 
 <strong>Function</strong>
 
-</th>
 <th >
 
 <strong>Description</strong>
 
-</th>
-</tr>
-</thead>
 <tbody>
 <tr>
 <td >
 
 ![](/img/media/image236.png)
 
-</td>
 <td >
 
 The [Arch/Curve] tool in the [TMJ] layout is used to draw a half hexagon on the TMJ area in the [Axial] pane, which in turn generates the images in the [Coronal] and [Sagittal] planes, see <strong>Fig. 6.48</strong>
 
-</td>
-</tr>
 <tr>
 <td >
 
 ![](/img/media/image237.png)
 
-</td>
 <td >
 
 Used to make modifications to the arch/curve.
-
-</td>
-</tr>
-</tbody>
-</table>
 
 ![](/img/media/image42.png)![](/img/media/image42.png)![](/img/media/image239.png)**Fig. 6.48** \[TMJ Tab\] Layout
 

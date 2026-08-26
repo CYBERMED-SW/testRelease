@@ -5,6 +5,20 @@ sidebar_label: "01. Introduction"
 sidebar_position: 1
 ---
 
+[H.1 Introduction of a new license [216](#h.1-introduction-of-a-new-license)](#h.1-introduction-of-a-new-license)
+
+[H.2 License Policy [216](#h.2-license-policy)](#h.2-license-policy)
+
+[H.3 License Types and Rehosting License [219](#_Toc169535417)](#_Toc169535417)
+
+[Appendix I: Auto Update Policy [220](#_Toc169535418)](#_Toc169535418)
+
+![광장이(가) 표시된 사진 자동 생성된 설명](D:\Downloads\Data\OnDemand3D_Manual\testRelease\static\img\media/media/image10.png)
+
+> 1\. INTRODUCTION
+
+INTRODUCTION
+
 OnDemand3D™ App is a highly-advanced 3D imaging software developed for dentists, clinicians and research experts for use in the planning and simulation of patient treatment, accurate diagnosis, and advanced research. OnDemand3D™ utilizes DICOM data across modalities to reconstruct 3D volumes by means of the latest and best in 3D technology. OnDemand3D™ App provides specialized layouts, reconstructed images and tools for accurate and precise diagnoses.
 
 OnDemand3D™ App has the following modules with each module designed for a specific use by clinical professionals.
@@ -55,14 +69,9 @@ OnDemand3D™ takes integrated database management to a new level with X-Image. 
 
 In2Guide utilizes OnDemand3D™’s powerful 3D engine to create a 3D volume from DICOM data for an intuitive way to plan your implant surgery. You can turn your virtual planning data into a real custom made surgical template with depth and angle control by ordering directly from In2Guide.
 
+![광장이(가) 표시된 사진 자동 생성된 설명](D:\Downloads\Data\OnDemand3D_Manual\testRelease\static\img\media/media/image10.png)
 
-![광장이(가) 표시된 사진](/img/media/image10.png)
-
-
-1. INTRODUCTION
-
-
-
+> 1\. INTRODUCTION
 
 **Warnings before using**
 
@@ -82,129 +91,15 @@ In2Guide utilizes OnDemand3D™’s powerful 3D engine to create a 3D volume fro
 
 1\) Label
 
-<table >
-<colgroup>
-<col  />
-<col  />
-</colgroup>
-<thead>
-<tr>
-<th rowspan="14"></th>
-<th><ol>
-<li>
-Product name
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-CE Marking
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-Model number
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-Serial Number
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-Date of manufacture
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-Fragile
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-Consult instructions for use
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-Temperature limit
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-Humidity limitation
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-Caution
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-Medical device
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-Manufacturer
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-EC representative
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-Unique Device Identification
-</li>
-</ol></th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
+[TABLE]
 
 2\) Manual
 
-| ![](/img/media/image12.png) | Caution |
+| ![](D:\Downloads\Data\OnDemand3D_Manual\testRelease\static\img\media/media/image12.png) | Caution |
 |:--:|----|
-| ![A picture containing drawing Description](/img/media/image13.png) | Information is given to the user |
-| ![](/img/media/image14.png) | Tip is given to the user |
+| ![A picture containing drawing Description automatically generated](D:\Downloads\Data\OnDemand3D_Manual\testRelease\static\img\media/media/image13.png) | Information is given to the user |
+| ![](D:\Downloads\Data\OnDemand3D_Manual\testRelease\static\img\media/media/image14.png) | Tip is given to the user |
 
+> 2\. INSTALLATION
 
-
----
-
-[🏠 English Home](Home-EN) | [Next: 2. Installation & System Requirements ▶](02-Installation-EN)
-
----
-
-[🏠 Home](Home) | [Next: 2. Installation & System Requirements ▶](02-Installation-EN)
+INSTALLATION

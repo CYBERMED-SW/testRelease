@@ -5,9 +5,6 @@ sidebar_label: "08. Report"
 sidebar_position: 8
 ---
 
-</figcaption>
-
-
 Select paper size for the report and the image layout using the and set font size, text styles, and text alignment.
 
 The \[Reading\] section will be automatically settled with the patient information when captured images are inserted into the Report, as can be seen below.
@@ -15,83 +12,59 @@ The \[Reading\] section will be automatically settled with the patient informati
 **Reading**
 
 <table >
-<colgroup>
-<col  />
-<col  />
-<col  />
-<col  />
-</colgroup>
+
 <thead>
 <tr>
 <th>
 
 Patient Name
 
-</th>
 <th>
 
 demo
 
-</th>
 <th>
 
 Patient ID
 
-</th>
 <th>
 
 3D Ceph
 
-</th>
-</tr>
-</thead>
 <tbody>
 <tr>
 <td>
 
 Age / Sex
 
-</td>
 <td>
 
 20 / F
 
-</td>
 <td>
 
 Study ID
 
-</td>
 <td>
 
 27942
 
-</td>
-</tr>
 <tr>
 <td>
 
 Study Date
 
-</td>
 <td>
 
 20101111
 
-</td>
 <td>
 
 Description
 
-</td>
 <td>
 
 Demo
-
-</td>
-</tr>
-</tbody>
-</table>
 
 **Fig. 8.7** All of the information above can be edited if necessary
 
@@ -102,97 +75,71 @@ Demo
 **Fig. 8.8** Use the tools provided and drag and drop images onto the template
 
 <table>
-<colgroup>
-<col  />
-<col  />
-<col  />
-<col  />
-</colgroup>
+
 <thead>
 <tr>
 <th >
 
 <strong>Tool</strong>
 
-</th>
 <th >
 
 <strong>Description</strong>
 
-</th>
 <th >
 
 <strong>Tool</strong>
 
-</th>
 <th >
 
 <strong>Description</strong>
 
-</th>
-</tr>
-</thead>
 <tbody>
 <tr>
 <td >
 
 ![](/img/media/image347.png)
 
-</td>
 <td >
 
 [Print]
 
-</td>
 <td >
 
 ![](/img/media/image348.png)
 
-</td>
 <td >
 
 Change [Layout]
 
-</td>
-</tr>
 <tr>
 <td >
 
 ![](/img/media/image349.png)
 
-</td>
 <td >
 
 [Merge] cells
 
-</td>
 <td >
 
 ![](/img/media/image350.png)
 
-</td>
 <td >
 
 [Clear] selected cell or all cells if nothing is selected.
 
-</td>
-</tr>
 <tr>
 <td >
 
 ![](/img/media/image351.png)
 
-</td>
 <td >
 
 [Clear ALl]
 
-</td>
 <td ></td>
 <td ></td>
-</tr>
-</tbody>
-</table>
 
 ### Printer Options
 

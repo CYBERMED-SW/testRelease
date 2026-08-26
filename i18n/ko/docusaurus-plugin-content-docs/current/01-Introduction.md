@@ -75,129 +75,13 @@ In2Guide는 OnDemand3D™의 3D 엔진을 활용하여 DICOM 데이터로부터 
 
 1\) 라벨
 
-<table >
-<colgroup>
-<col  />
-<col  />
-</colgroup>
-<thead>
-<tr>
-<th rowspan="14"></th>
-<th><ol>
-<li>
-제품이름
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-CE 표시
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-모델 번호
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-시리얼 번호
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-제조일자
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-취급주의
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-사용 지침
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-온도
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-습도
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-경고
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-의료기기
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-제조사
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-EC 표기
-</li>
-</ol></th>
-</tr>
-<tr>
-<th><ol>
-<li>
-유니크 번호
-</li>
-</ol></th>
-</tr>
-</thead>
-<tbody>
-</tbody>
-</table>
+[TABLE]
 
 2\) 설명서
 
-| ![](/img/media/image15.png) | 경고 |
+| ![](D:\Downloads\Data\OnDemand3D_Manual\testRelease\static\img\media/media/image15.png) | 경고 |
 |:--:|----|
-| ![A picture containing drawing Description automatically generated](/img/media/image16.png) | 정보 |
-| ![](/img/media/image17.png) | 팁 |
+| ![A picture containing drawing Description automatically generated](D:\Downloads\Data\OnDemand3D_Manual\testRelease\static\img\media/media/image16.png) | 정보 |
+| ![](D:\Downloads\Data\OnDemand3D_Manual\testRelease\static\img\media/media/image17.png) | 팁 |
 
-
-
----
-
-[🏠 홈으로](Home) | [다음: 2. 설치 및 시스템 요구사항 ▶](02-설치-및-시스템-요구사항)
-
----
-
-[🏠 홈으로](Home-KR) | [다음: 2. 설치 및 시스템 요구사항 ▶](02-설치-및-시스템-요구사항)
+> 2\. INSTALLATION

@@ -5,9 +5,6 @@ sidebar_label: "03. DBM"
 sidebar_position: 3
 ---
 
-</figcaption>
-
-
 **Fig. 3.8** Add remote server information
 
 ![](/img/media/image15.png)
@@ -29,165 +26,120 @@ A backup CD can be created using OnDemand3D™ App if there is a CD/DVD-R or CD/
 **\**
 
 <table>
-<colgroup>
-<col  />
-<col  />
-</colgroup>
+
 <thead>
 <tr>
 <th>
 
 <strong>Function</strong>
 
-</th>
 <th>
 
 <strong>Description</strong>
 
-</th>
-</tr>
-</thead>
 <tbody>
 <tr>
 <td>
 
 <strong>Include Joliet Directories</strong>
 
-</td>
 <td>
 
 The standard file system named “Joliet” is used to support long file names and compatibility with non-Roman characters. A CD made without checking this option may result in compatibility problems.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Use Buffer Protection</strong>
 
-</td>
 <td>
 
 This function is used to prevent a “Buffer Under Run” error.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Finalize CD</strong>
 
-</td>
 <td>
 
 Disables “Multi-Session” recording on a CD. The CD-RW must be reformatted entirely to change data once it has been burned.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>DICOMDIR</strong>
 
-</td>
 <td>
 
 References files and contains a description and access information for all the studies on the CD.
-
-</td>
-</tr>
-</tbody>
-</table>
 
 ![](/img/media/image44.png)
 
 **Fig. 3.10** Burning Options
 
 <table >
-<colgroup>
-<col  />
-<col  />
-</colgroup>
+
 <thead>
 <tr>
 <th>
 
 <strong>Function</strong>
 
-</th>
 <th>
 
 <strong>Description</strong>
 
-</th>
-</tr>
-</thead>
 <tbody>
 <tr>
 <td>
 
 <strong>Media Info</strong>
 
-</td>
 <td>Shows CD/DVD information.</td>
-</tr>
+
 <tr>
 <td>
 
 <strong>Erase Media</strong>
 
-</td>
 <td>
 
 If the medium is a CD/DVD-RW, the user can erase the contents of the CD.
 
-</td>
-</tr>
 <tr>
 <td >
 
 <strong>Detect</strong>
 
-</td>
 <td>Detects the size of the data to be recorded.</td>
-</tr>
+
 <tr>
 <td>
 
 <strong>Delete All</strong>
 
-</td>
 <td>
 
 Delete all imported data to clear spool directory.
 
-
 <em><strong>** Recommended to use once before dragging in data and burning CD.</strong></em>
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Record CD/DVD</strong>
 
-</td>
 <td>
 
 Start burning the CD/DVD.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Record USB Drive</strong>
 
-</td>
 <td>Record the selected data to a USB, network drive, etc.</td>
-</tr>
-</tbody>
-</table>
 
 Select CD-ROM drive and burn speed using the drop-down menus shown below.
 
@@ -244,92 +196,66 @@ The \[Database Explorer\] shows DICOM data from the selected \[Data Source\]. Th
 ![](/img/media/image15.png)**Fig. 3.16** If necessary, use the blue rectangular outline provided on the \[ROI and Range\] images and the slider bar provided at the bottom to adjust region and range of interest.
 
 <table >
-<colgroup>
-<col  />
-<col  />
-</colgroup>
+
 <thead>
 <tr>
 <th>
 
 <strong>Function</strong>
 
-</th>
 <th ><strong>Description</strong></th>
-</tr>
-</thead>
+
 <tbody>
 <tr>
 <td>
 
 <strong>Detected Subseries</strong>
 
-</td>
 <td>
 
 When multiple series are selected in the DBM, all of the series are listed in [Detected Subseries]. To select two or more series, click while holding down the [Shift] or [Ctrl] key. Use the [Select All] button provided at the bottom left to select all sub-series.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>ROI</strong>
 
-
 <strong>(Region Of Interest)</strong>
 
-</td>
 <td>
 
 Select the region of interest to be loaded onto the module by dragging the parameters of the blue box shown in all three views.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Filter out the non-volume</strong>
 
-
 <strong>Subseries</strong>
 
-</td>
 <td>
 
 Filter out the non-volume sub-series which are not used to create volume rendered
 
-
 models.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Keep the current volume(s) in memory</strong>
 
-</td>
 <td>
 
 If this option is selected, the current volumes in memory will not be removed. After loading a new data, click the [Volume] button at the top of the toolbar to select and load stored volume data.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Range</strong>
 
-</td>
 <td>
 
 Adjust the range of images in the selected series by dragging the tips of the blue slide bar. The bars indicate the images that are currently selected.
-
-</td>
-</tr>
-</tbody>
-</table>
 
 > 3\. DBM (Database Manager)
 
@@ -346,293 +272,212 @@ Adjust the range of images in the selected series by dragging the tips of the bl
 ![텍스트이(가) 표시된 사진](/img/media/image55.png)Right-clicking on a DICOM folder will show the following drop-down menu.
 
 <table >
-<caption>
+
 Fig. 3.18 DICOM folder drop-down menu
-</caption>
-<colgroup>
-<col  />
-<col  />
-</colgroup>
+
 <thead>
 <tr>
 <th>
 
 <strong>Function</strong>
 
-</th>
 <th ><strong>Description</strong></th>
-</tr>
-</thead>
+
 <tbody>
 <tr>
 <td>
 
 <strong>Import</strong>
 
-</td>
 <td>
 
 Import data to <strong>Server</strong> or the [Master Database].
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Import Depth</strong>
 
-</td>
 <td>
 
 Select the number of sub-directories to be imported.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Convert to Analyzer</strong>
 
-</td>
 <td>
 
 View patient study information in the DICOM Analyzed View.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Open</strong>
 
-</td>
 <td>
 
 Open current folder.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Upper Directory</strong>
 
-</td>
 <td>
 
 Move to the upper directory folder.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Small Icon</strong>
 
-</td>
 <td>
 
 Change icon size to small (default).
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Big Icon</strong>
 
-</td>
 <td>
 
 Change icon size to large.
-
-</td>
-</tr>
-</tbody>
-</table>
 
 ![](/img/media/image56.jpeg)Right-click on a patient series in \[Database Explorer\] and see the following menu:
 
 **Fig. 3.19** Patient series 'drop down menu’
 
 <table >
-<colgroup>
-<col  />
-<col  />
-</colgroup>
+
 <thead>
 <tr>
 <th>
 
 <strong>Function</strong>
 
-</th>
 <th>
 
 <strong>Description</strong>
 
-</th>
-</tr>
-</thead>
 <tbody>
 <tr>
 <td>
 
 <strong>Delete from DB</strong>
 
-</td>
 <td>
 
 Delete selected data from the [Master Database].
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Set as Examined</strong>
 
-</td>
 <td>
 
 Set the study as examined data.
 
-
 (The Patient ID is shown in a normal sized font)
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Set as Unexamined</strong>
 
-</td>
 <td>
 
 Set the study as unexamined data.
 
-
 (The Patient ID is shown in a bold font)
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Copy to</strong>
 
-</td>
 <td>
 
 Copy selected data to the <strong>Server, Private DB and CD/DVD/USB Writer</strong>
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Move to</strong>
 
-</td>
 <td>
 
 Move selected data to the <strong>Server</strong>.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Export</strong>
 
-</td>
 <td>
 
 Export selected data to a remote source such as an USB drive, external hard drive, <strong>Desktop</strong>, etc.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Send to</strong>
 
-</td>
 <td>
 
 Send selected data to [Remote PACS Server].
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Properties</strong>
 
-</td>
 <td>
 
 View DICOM properties such as patient age, name, and number of images.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Edit</strong>
 
-</td>
 <td>
 
 Edit DICOM tag information of selected data or convert frame information.
 
-
 ![](/img/media/image57.png)
-
 
 <strong>Fig. 3.20</strong> [Edit] data information
 
-
 In the [Edit Information] dialog shown above, users will be able to re-enter information such as patient ID, patient sex, patient name, age, study ID, etc. To convert DICOM frame information, simply choose between [Original], [Split-frame] or [Multi Frame] and press [Send].
-
 
 To anonymize patient data, press [Anonymize] or press [Default] to revert back to default info.
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Import 3D Model (STL)</strong>
 
-</td>
 <td>
 
 Import 3D Model (STL) data as Cybermed Surface Mesh (.CSM) data. (Color .PLY file type is supported for all 3D Model functions in OnDemand3D.)
 
-</td>
-</tr>
 <tr>
 <td>
 
 <strong>Add Attachment</strong>
 
-</td>
 <td>
 
 Add files such as JPEG, PNG, PDF, or STL under a patient study series.
 
-
 ![](/img/media/image58.emf)![](/img/media/image59.emf)The attached files are saved in the [Master Database] and are included in the patient folder when exported out.
 
-
 <strong>Fig. 3.21</strong> Patient with attached PNG and STL data as seen in [Master Database] (left image) and seen as exported data (right image).
-
-</td>
-</tr>
-</tbody>
-</table>
 
 > 3\. DBM (Database Manager)
 

@@ -7,11 +7,9 @@ const config = {
   tagline: 'Comprehensive 3D Dental Imaging Software Guide',
   favicon: 'img/favicon.ico',
 
-  // Set the production url of your site here
   url: 'https://cybermed-sw.github.io',
   baseUrl: '/testRelease/',
 
-  // GitHub pages deployment config.
   organizationName: 'CYBERMED-SW',
   projectName: 'testRelease',
   deploymentBranch: 'gh-pages',
@@ -66,7 +64,6 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      image: 'img/docusaurus-social-card.jpg',
       navbar: {
         title: 'OnDemand3D™',
         logo: {

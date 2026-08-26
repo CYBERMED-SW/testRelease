@@ -5,19 +5,16 @@ sidebar_label: "11. X-Report"
 sidebar_position: 11
 ---
 
-</figcaption>
+**X-Report**
 
+X-Report has two main features: the X-Report tool, included in most of the modules on OnDemand3D™ and X-Report Template Designer. The X-Report tool is a user-friendly method of patient reporting, where users will be able to simply drag and drop images from their screen onto a pop-up report template that can then be expanded for further editing. X-Report Template Designer, on the other hand, creates report templates for OnDemand3D™. Through this, users can create specialized reports tailored to individual patient needs, thereby enhancing the efficiency of report writing.
 
-To switch from \[Multiple Image\] control to \[Series Image\] control and vice versa, simply right click on the image and click \[Switch to Series Image Control\] as shown below.
+**3D Ceph (Optional)**
 
-**Fig. 11.32** Switching from \[Multiple Image\] on the left to \[Series Image\] on the right
+3D Ceph calculates the relative functions between points, lines, and planes in a 3-dimensional setting providing more precise and accurate values for analysis. The user can customize and define the points, lines, planes, and functions for analysis, orthodontic and aesthetic treatment planning.
 
-![](/img/media/image526.png)![](/img/media/image527.png)**Group** Create a group box to group together several controls, as shown in **Fig. 11.33**. Users can also drag a data element folder into the report an select \[Group\], which will automatically create a group of controls already bound with data elements.
+The user can also superimpose two sets of data, such as pre and post-op data for analysis, as well as use a 2D photo for a 3D volume mapping and generate a 2D X-ray for patient consultation.
 
-**Fig. 11.33** Automatically generate a \[Group\] of controls
+**X-Image (Optional)**
 
-**\[Managing Pages\]**
-
-![](/img/media/image528.png)Add or delete pages using the \[+\] and \[-\] icons provided and drag and drop pages to change the order.
-
-**Fig. 11.34** \[Page\] Section
+OnDemand3D™ takes integrated database management to a new level with X-Image. Both 2D and 3D data are integrated into a modality-centered layout with full acquisition capabilities. A powerful tool that converts imported common image files into DICOM format (.dcm) for transmitting to PACS. X-Image includes a selection of customizable Filter Presets along with a set of image manipulation and measurement tools.
